@@ -30,7 +30,7 @@ related:
   - oceanside-density-cap-findings
   - oceanside-inclusionary-housing
   - fiscal-productivity
-last-updated: 2026-10-20
+last-updated: 2026-11-30
 ---
 
 # CCC-Oceanside Correspondence: Downtown Density Cap LCPA
@@ -149,7 +149,7 @@ Average downtown density: ~175 du/acre.
 Etrakit discretionary filing data and APR Table A confirm the density cap killed market-rate downtown development. Full three-check analysis in [oceanside-density-cap-findings](oceanside-density-cap-findings.md).
 
 **Key numbers:**
-- Pre-cap peak: 14 downtown housing filings in 2023 (1,465 APR proposed units)
+- Pre-cap peak: 14 downtown housing filings in 2023 (1,644 APR proposed units, 919 from projects new that year)
 - Post-cap: 35 APR proposed units downtown in 2025. Zero 50+ unit market-rate projects. Only affordable-only and small infill filing.
 - SB 330 vesting burst Nov-Dec 2023 confirms developers anticipated infeasibility under 86 du/acre.
 - Non-downtown filings steady at 8-9/year, ruling out citywide market downturn.

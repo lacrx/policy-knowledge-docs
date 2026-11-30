@@ -32,7 +32,7 @@ related:
   - policy-impact-filing-analysis
   - supply-skepticism-rebuttal
   - fiscal-productivity
-last-updated: 2026-10-20
+last-updated: 2026-11-30
 ---
 
 # Oceanside Density Cap: Cross-Verified Findings
@@ -60,13 +60,13 @@ Downtown housing filings were robust and accelerating before the cap.
 | 2022 | 11 | 810 Mission (206u), Modera Neptune, 901 Pier View |
 | 2023 | 14 | Regal Cinema (332u), 712 Seagaze (179u), 801 Mission (230u), Rodeway Inn (271u) |
 
-APR confirms: 2022 downtown proposed units = 1,111. 2023 = 1,465. Peak filing years.
+APR confirms: peak filing years. Downtown proposed units, all filings / new projects only: 2022 = 1,226 / 1,111; 2023 = 1,644 / 919. "New projects only" counts a parcel and address in the first year it appears, so refilings such as 712 Seagaze (2021, 2022, 2023) count once. Source: yimby.analysis `downtown_units.py` as of 2026-11-30, which places every APR row by parcel centroid, then GIS zone, then the row's coordinates. Earlier figures (1,111 and 1,465 for 2022 and 2023) dropped rows whose APN was missing from the parcel file.
 
 Council voted the 86 du/acre cap in October 2023. SB 330 vesting burst followed immediately: Nov-Dec 2023 saw five filings with SB 330 preliminary applications locking in pre-cap density. Developers anticipated the freeze and raced to vest.
 
 ### Check 2: Same Year, Different Geography (Non-Downtown)
 
-Non-downtown housing filings held steady at 8-9/year through 2024-2025. APR non-downtown units: 1,185 in 2024, 1,919 in 2025 (driven by large non-downtown projects). Citywide pipeline works. Development did not stop. It stopped in the cap zone.
+Non-downtown housing filings held steady at 8-9/year through 2024-2025. APR non-downtown units: 1,189 in 2024, 1,810 in 2025 (driven by large non-downtown projects). Citywide pipeline works. Development did not stop. It stopped in the cap zone.
 
 ### Check 3: Same Year, Same Geography (Post-Cap Downtown)
 
@@ -76,7 +76,7 @@ Non-downtown housing filings held steady at 8-9/year through 2024-2025. APR non-
 | 2025 | 11 | Only 50+ unit project is 100% affordable (3296 Mission, 100u). Market-rate filings: 2-unit condo addition, condos, triplex. |
 | 2026 | 0 housing | One medical office building. Zero residential filings year-to-date. |
 
-APR confirms: 2025 downtown proposed = 35 units total. Largest market-rate project: 24 units. No density bonus projects. For comparison, 2023 downtown proposed = 1,465 units.
+APR confirms: 2025 downtown proposed = 35 units total (31 from new projects). Largest market-rate project: 24 units. No density bonus projects. For comparison, 2023 downtown proposed = 1,644 units, 919 from new projects. 2024 = 811, 574 new.
 
 ### Three-Check Conclusion
 
