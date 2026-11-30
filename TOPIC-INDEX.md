@@ -26,11 +26,35 @@ Aliases: california housing law, haa enforcement, housing accountability act, bu
 Skills: draft-pra-request
 Aliases: ab 1398, rezoning deadline, housing element rezoning, rezoning compliance
 
+## coastal-zone / density-caps / policy-impact / obstruction-patterns / coastal-act / sb-79 / density-bonus / fiscal-impact / housing-supply
+
+**oceanside-density-cap-findings** → [oceanside-density-cap-findings](articles/coastal-zone/oceanside-density-cap-findings.md)
+Skills: []
+Aliases: oceanside density cap impact, oceanside filing analysis, oceanside three-check analysis, coastal act shield sm3, oceanside sb 79 collision
+
+## coastal-zone / density-caps / coastal-act / density-bonus / sb-330 / lcp-compliance / obstruction-patterns
+
+**oceanside-density-cap-lcpa** → [oceanside-density-cap-lcpa](articles/coastal-zone/oceanside-density-cap-lcpa.md)
+Skills: []
+Aliases: oceanside density cap, oceanside downtown density, ccc oceanside lcpa, lcp-6-ocn-25-0029-2, coastal act density bonus, sm3 coastal act shield
+
+## coastal-zone / inclusionary-housing / coastal-act / lcp-compliance / obstruction-patterns
+
+**oceanside-inclusionary-housing** → [oceanside-inclusionary-housing](articles/coastal-zone/oceanside-inclusionary-housing.md)
+Skills: []
+Aliases: oceanside inclusionary housing, lcp-6-ocn-25-0030-2, oceanside affordable housing ordinance
+
 ## fiscal-policy / land-value-tax / housing-finance / property-tax-reform / georgism / anti-speculation
 
 **land-value-tax** → [land-value-tax](articles/fiscal-policy/land-value-tax.md)
 Skills: _(none)_
 Aliases: lvt, land tax, split-rate property tax, georgist tax, henry george tax, site value tax
+
+## fiscal-policy / tax-policy / housing-finance / impact-fees / sales-tax / prop-13 / transfer-tax / fiscalization / housing-supply
+
+**tax-policy-housing** → [tax-policy-housing](articles/fiscal-policy/tax-policy-housing.md)
+Skills: _(none)_
+Aliases: progressive tax, regressive tax, sales tax housing, impact fees, transfer tax, measure ula, fiscalization of land use, prop 13 housing, lihtc, mortgage interest deduction, tif housing, inclusionary zoning tax
 
 ## housing-advocacy / housing-policy / social-housing / zoning-reform / tenant-protections / housing-supply / construction-costs / public-land-banking / housing-first / ethnic-integration
 
