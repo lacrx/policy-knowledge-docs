@@ -62,7 +62,7 @@ class TestParseFrontmatter:
             ---
         """)
         fm = gen.parse_frontmatter(text)
-        assert fm["skills"] == "[]"
+        assert fm["skills"] == []
 
     def test_empty_list_via_items(self):
         text = textwrap.dedent("""\
