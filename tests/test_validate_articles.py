@@ -31,6 +31,17 @@ class TestParseFrontmatter:
         fm = va.parse_frontmatter(text)
         assert fm["topics"] == ["python", "docker"]
 
+    def test_flow_lists(self):
+        text = textwrap.dedent("""\
+            ---
+            skills: []
+            topics: [python, "docker"]
+            ---
+        """)
+        fm = va.parse_frontmatter(text)
+        assert fm["skills"] == []
+        assert fm["topics"] == ["python", "docker"]
+
     def test_no_frontmatter(self):
         assert va.parse_frontmatter("# Just a heading\nSome text") is None
 

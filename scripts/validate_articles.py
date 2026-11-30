@@ -50,7 +50,10 @@ def parse_frontmatter(text):
             key = kv_match.group(1)
             value = kv_match.group(2).strip()
             current_key = key
-            if value:
+            if value.startswith("[") and value.endswith("]"):
+                # Inline YAML flow list: `skills: []` or `topics: [a, b]`
+                result[key] = [_strip_quotes(v.strip()) for v in value[1:-1].split(",") if v.strip()]
+            elif value:
                 result[key] = _strip_quotes(value)
             else:
                 result[key] = []

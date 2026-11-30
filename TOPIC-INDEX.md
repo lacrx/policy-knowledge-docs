@@ -29,19 +29,19 @@ Aliases: ab 1398, rezoning deadline, housing element rezoning, rezoning complian
 ## coastal-zone / density-caps / policy-impact / obstruction-patterns / coastal-act / sb-79 / density-bonus / fiscal-impact / housing-supply
 
 **oceanside-density-cap-findings** → [oceanside-density-cap-findings](articles/coastal-zone/oceanside-density-cap-findings.md)
-Skills: []
+Skills: _(none)_
 Aliases: oceanside density cap impact, oceanside filing analysis, oceanside three-check analysis, coastal act shield sm3, oceanside sb 79 collision
 
 ## coastal-zone / density-caps / coastal-act / density-bonus / sb-330 / lcp-compliance / obstruction-patterns
 
 **oceanside-density-cap-lcpa** → [oceanside-density-cap-lcpa](articles/coastal-zone/oceanside-density-cap-lcpa.md)
-Skills: []
+Skills: _(none)_
 Aliases: oceanside density cap, oceanside downtown density, ccc oceanside lcpa, lcp-6-ocn-25-0029-2, coastal act density bonus, sm3 coastal act shield
 
 ## coastal-zone / inclusionary-housing / coastal-act / lcp-compliance / obstruction-patterns
 
 **oceanside-inclusionary-housing** → [oceanside-inclusionary-housing](articles/coastal-zone/oceanside-inclusionary-housing.md)
-Skills: []
+Skills: _(none)_
 Aliases: oceanside inclusionary housing, lcp-6-ocn-25-0030-2, oceanside affordable housing ordinance
 
 ## fiscal-policy / land-value-tax / housing-finance / property-tax-reform / georgism / anti-speculation
