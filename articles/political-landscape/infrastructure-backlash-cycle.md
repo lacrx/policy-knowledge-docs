@@ -6,8 +6,6 @@ topics:
   - bike-infrastructure
   - obstruction-patterns
   - housing-advocacy
-  - local-control
-  - electoral-strategy
 summary: >
   How local anti-urbanist electoral waves form, govern, and break. Documents the Encinitas 2018-2026 cycle in full: two bike infrastructure projects generating years of grievance, a 2024 wave producing a 4-1 anti-mandate council, a governing record of promised defiance and delivered compliance, and a 2026 correction toward procedural moderation rather than urbanism. Identifies the mechanism (implementation failure, not mode share) and the advocacy implications (build quality is political infrastructure; backlash corrections do not produce pro-urbanist majorities).
 skills: []
@@ -96,7 +94,7 @@ The state blocked it. Sen. Blakespear's SB 569, a statewide bike infrastructure 
 
 **Housing.** The council endorsed the **Our Neighborhood Voices** constitutional amendment, which would let local governments override conflicting state housing law. It failed to qualify for the 2022, 2024, and 2026 ballots. Blakespear said she saw **"no appetite in Sacramento"** for what Encinitas wanted; Assemblymember Chris Ward warned courts would uphold state law.
 
-**And then it complied.** On February 12, 2025 the council upheld approval of the **448-unit Quail Meadows project** (90 affordable units), denying an appeal. Press coverage reports that HCD had warned that rejection risked housing element decertification and Builder's Remedy exposure. Ehlers called it a **"Sophie's choice."** The civic group Encinitas Action states the council approved every housing development that came before it. See [ca-housing-enforcement](../ca-housing-law/ca-housing-enforcement.md) for the compliance-under-threat pattern and [north-county-enforcement-cases](../ca-housing-law/north-county-enforcement-cases.md) for the record.
+**And then it complied.** In February 2025 the council approved the 448-unit Quail Meadows project 3-1, writing into its resolution that it acted "under duress" because of HCD. The vote and the statement are in [north-county-enforcement-cases](../ca-housing-law/north-county-enforcement-cases.md). The civic group Encinitas Action states the council approved every housing development that came before it. See [ca-housing-enforcement](../ca-housing-law/ca-housing-enforcement.md) for the compliance-under-threat pattern.
 
 **The generalizable finding: an anti-mandate council changes the volume of the rhetoric, not the direction of the policy outcomes.** Prior Encinitas councils also opposed state mandates rhetorically and complied when penalties loomed. What the wave bought its voters was confrontation, reversal costs, and intergovernmental conflict. It did not buy fewer approved units.
 
@@ -159,7 +157,6 @@ Carry these forward; do not cite the affected items until resolved.
 - **2026 results are pre-certification** (certification December 3, 2026). All margins and percentages above are preliminary.
 - **San Antonio appointment date.** Source notes give "January 2024," which conflicts with Ehlers vacating the District 4 seat after the November 2024 mayoral election. The appointment was most likely January 2025. Date omitted from the body above pending verification.
 - **"Approved every housing project"** comes from the civic group Encinitas Action. Check it against the city's project approvals for 2025-2026 before stating it as fact.
-- **Quail Meadows vote count and HCD warning.** The record shows only the February 12, 2025 outcome; the HCD warning is from press coverage. See [north-county-enforcement-cases](../ca-housing-law/north-county-enforcement-cases.md).
 - **The "400% serious crash increase" figure** is sourced secondhand through news coverage of a commission presentation. Before using it as a worked debunking example, obtain the underlying presentation and the city's own crash records.
 
 ---

@@ -6,7 +6,7 @@
 |--------|---------|--------|
 | active-transport, bike-infrastructure, economic-impact, obstruction-patterns | [bike-lane-economic-impact](articles/active-transport/bike-lane-economic-impact.md) | [evaluate-bike-lane-claim](skills/evaluate-bike-lane-claim.md) |
 | building-safety, fire-safety, building-codes, density-safety, housing-advocacy | [building-safety-by-type](articles/building-safety/building-safety-by-type.md) | _(none)_ |
-| ca-housing-law, rhna-compliance, sb-79, density-bonus, housing-element, adu-law, obstruction-patterns | [ca-housing-enforcement](articles/ca-housing-law/ca-housing-enforcement.md) | [draft-pra-request](skills/draft-pra-request.md) |
+| ca-housing-law, rhna-compliance, sb-79, density-bonus, housing-element, builders-remedy, adu-law, obstruction-patterns | [ca-housing-enforcement](articles/ca-housing-law/ca-housing-enforcement.md) | [draft-pra-request](skills/draft-pra-request.md) |
 | ca-housing-law, builders-remedy, housing-element, obstruction-patterns, sb-330 | [north-county-enforcement-cases](articles/ca-housing-law/north-county-enforcement-cases.md) | [draft-pra-request](skills/draft-pra-request.md) |
 | ca-housing-law, sb-79, obstruction-patterns, transit-oriented-development | [north-county-sb79-implementation](articles/ca-housing-law/north-county-sb79-implementation.md) | [draft-pra-request](skills/draft-pra-request.md) |
 | ca-housing-law, rhna-compliance, housing-element, obstruction-patterns | [rezoning-compliance](articles/ca-housing-law/rezoning-compliance.md) | [draft-pra-request](skills/draft-pra-request.md) |
@@ -32,7 +32,7 @@
 | transit-oriented-development, public-land-banking, housing-supply, sb-79 | [nctd-station-redevelopment](articles/land-use-analysis/nctd-station-redevelopment.md) | [draft-pra-request](skills/draft-pra-request.md) |
 | land-use-analysis, density-caps, permit-analysis, obstruction-patterns, policy-impact | [policy-impact-filing-analysis](articles/land-use-analysis/policy-impact-filing-analysis.md) | _(none)_ |
 | political-landscape, housing-advocacy, supply-skepticism, social-housing, democratic-socialism, dsa | [dsa-housing-ideology](articles/political-landscape/dsa-housing-ideology.md) | _(none)_ |
-| political-landscape, active-transport, bike-infrastructure, obstruction-patterns, housing-advocacy, local-control, electoral-strategy | [infrastructure-backlash-cycle](articles/political-landscape/infrastructure-backlash-cycle.md) | _(none)_ |
+| political-landscape, active-transport, bike-infrastructure, obstruction-patterns, housing-advocacy | [infrastructure-backlash-cycle](articles/political-landscape/infrastructure-backlash-cycle.md) | _(none)_ |
 | political-landscape, housing-advocacy, yimby, social-housing, left-yimby, housing-supply, tenant-protections | [left-yimby-coalition](articles/political-landscape/left-yimby-coalition.md) | _(none)_ |
 | political-landscape, housing-advocacy, social-democracy, democratic-socialism, international-comparison | [us-social-democracy-gap](articles/political-landscape/us-social-democracy-gap.md) | _(none)_ |
 | pra-strategy, government-transparency, enforcement-strategy, housing-accountability | [cpra-compliance](articles/pra-strategy/cpra-compliance.md) | [draft-pra-request](skills/draft-pra-request.md) |
