@@ -124,6 +124,8 @@ Court-ordered compliance / rezoning
 
 The case law above shows what happens when cities litigate and lose. It may understate enforcement's reach, because much compliance never reaches a court. The working hypothesis is that an HCD warning about housing element certification can be enough on its own, even against councils elected to resist state mandates. So far it rests on one documented case. In Quail Meadows (Encinitas, February 2025), the council wrote into its approval resolution that it acted "under duress" because of "credible threats from HCD". The "threat" was a technical assistance letter saying denial "may jeopardize" housing element compliance. The city's own counsel then spelled out the decertification and builder's remedy risk. The letter, memo and vote are in [north-county-enforcement-cases](north-county-enforcement-cases.md).
 
+**How the pressure actually traveled.** HCD never wrote "decertification" or "builder's remedy." Its letter cited the law and closed with a possible referral to the Attorney General. The council's own housing counsel turned that into a risk memo naming decertification as "a truly draconian penalty." The council voted on the memo's reading, not the letter's wording. The working pieces were a routine state letter, a trusted local lawyer, and a hard procedural limit (the five-hearing rule had run out).
+
 **Why it would work.** In law, the builder's remedy applies whenever the housing element is out of compliance. That removes discretion wholesale instead of penalizing one decision. In practice, cities still contest whether a project qualifies, and Seaside Ridge (Del Mar) has been in dispute since 2022. The table compares the legal exposure, not the speed of relief:
 
 | Ordinary HAA exposure | Decertification exposure |
@@ -133,14 +135,17 @@ The case law above shows what happens when cities litigate and lose. It may unde
 | Penalty is money (insurable, budgetable, appealable) | Penalty is loss of control (money cannot buy it back) |
 | Needs a plaintiff and years of litigation | Applies while the element is noncompliant; vests at preliminary application. Cities still contest qualification, so it can also end in litigation |
 
-A council can absorb a fine and tell its base it fought. It cannot absorb open-ended builder's remedy exposure and still claim local control. **The threat that works takes away discretion, not money.**
+A council can absorb a fine and tell its base it fought. It cannot absorb open-ended builder's remedy exposure and still claim local control. On the one case so far, the threat that worked took away discretion, not money.
 
 **What advocates can do:**
 
 1. **Request the HCD correspondence.** Technical assistance letters and certification warnings are the leverage, and they are disclosable. See [cpra-compliance](../pra-strategy/cpra-compliance.md).
-2. **Raise decertification exposure before the hearing, not after the denial.** Litigation after a denial recovers the project in years. An exposure memo before the hearing can recover it in one meeting.
-3. **Frame exposure as loss of discretion.** Staff reports that count only HAA dollar penalties understate the stakes that councils actually weigh.
-4. **Document the approval record of anti-mandate majorities.** A council that campaigned against development and then approved the projects before it is a strong rebuttal to the next such campaign. Check the city's project list rather than relying on an advocacy group's count. See [infrastructure-backlash-cycle](../political-landscape/infrastructure-backlash-cycle.md).
+2. **Ask HCD for a letter before a contested hearing.** The Housing Accountability Unit accepts complaints and requests for review from the public. A routine technical assistance letter on the record was enough in Encinitas; the record does not show who prompted it.
+3. **Get the city attorney's risk memo into the packet.** Councils trust their own counsel over the state. Ask that counsel brief decertification and penalty exposure in writing before the vote.
+4. **Count the hearings.** Track hearings against the five-hearing limit (Gov. Code § 65905.5(a)) from the start, and raise the count in public comment once it is close.
+5. **Raise decertification exposure before the hearing, not after the denial.** Litigation after a denial recovers the project in years. An exposure memo before the hearing can recover it in one meeting.
+6. **Frame exposure as loss of discretion.** Staff reports that count only HAA dollar penalties understate the stakes that councils actually weigh.
+7. **Document the approval record of anti-mandate majorities.** A council that campaigned against development and then approved the projects before it is a strong rebuttal to the next such campaign. Check the city's project list rather than relying on an advocacy group's count. See [infrastructure-backlash-cycle](../political-landscape/infrastructure-backlash-cycle.md).
 
 ---
 
