@@ -18,7 +18,19 @@ Aliases: apartment safety, multi-family fire safety, surfside condo collapse, bu
 
 **ca-housing-enforcement** → [ca-housing-enforcement](articles/ca-housing-law/ca-housing-enforcement.md)
 Skills: draft-pra-request
-Aliases: california housing law, haa enforcement, housing accountability act, builders remedy, sb 79 compliance
+Aliases: california housing law, haa enforcement, housing accountability act, builders remedy, sb 79 compliance, anticipatory compliance, decertification threat, our neighborhood voices
+
+## ca-housing-law / builders-remedy / housing-element / obstruction-patterns / sb-330
+
+**north-county-enforcement-cases** → [north-county-enforcement-cases](articles/ca-housing-law/north-county-enforcement-cases.md)
+Skills: draft-pra-request
+Aliases: seaside ridge, lazier v. del mar, del mar builders remedy, carlsbad growth management moratorium, proposition e carlsbad, quail meadows
+
+## ca-housing-law / sb-79 / obstruction-patterns / transit-oriented-development
+
+**north-county-sb79-implementation** → [north-county-sb79-implementation](articles/ca-housing-law/north-county-sb79-implementation.md)
+Skills: draft-pra-request
+Aliases: sb 79 north county, oceanside sb 79, escondido sb 79, san marcos sb 79, sb 79 phasing ordinance, sb 79 walking path exemption
 
 ## ca-housing-law / rhna-compliance / housing-element / obstruction-patterns
 
@@ -140,6 +152,12 @@ Aliases: apr estimation, housing proposal estimation, permit-based estimation, p
 Skills: fetch-policy-bundle
 Aliases: revenue per acre, fiscal impact analysis, strong towns fiscal, density fiscal productivity, infrastructure lifecycle
 
+## transit-oriented-development / public-land-banking / housing-supply / sb-79
+
+**nctd-station-redevelopment** → [nctd-station-redevelopment](articles/land-use-analysis/nctd-station-redevelopment.md)
+Skills: draft-pra-request
+Aliases: nctd redevelopment, oceanside transit center redevelopment, escondido transit center redevelopment, carlsbad village station, toll brothers nctd, nctd joint development
+
 ## land-use-analysis / density-caps / permit-analysis / obstruction-patterns / policy-impact
 
 **policy-impact-filing-analysis** → [policy-impact-filing-analysis](articles/land-use-analysis/policy-impact-filing-analysis.md)
@@ -151,6 +169,12 @@ Aliases: filing freeze analysis, density cap impact, development application ana
 **dsa-housing-ideology** → [dsa-housing-ideology](articles/political-landscape/dsa-housing-ideology.md)
 Skills: _(none)_
 Aliases: dsa housing, democratic socialists housing, dsa supply skepticism, dsa anti-market housing, dsa marxist takeover, dsa housing resolution, engels housing question dsa, dsa factional composition, red star caucus, bread and roses caucus
+
+## political-landscape / active-transport / bike-infrastructure / obstruction-patterns / housing-advocacy / local-control / electoral-strategy
+
+**infrastructure-backlash-cycle** → [infrastructure-backlash-cycle](articles/political-landscape/infrastructure-backlash-cycle.md)
+Skills: _(none)_
+Aliases: bikelash, bike lane backlash, infrastructure backlash, anti-urbanist wave, encinitas bikelash, santa fe drive, leucadia streetscape, bike lane removal, anti-mandate council, local control backlash
 
 ## political-landscape / housing-advocacy / yimby / social-housing / left-yimby / housing-supply / tenant-protections
 
