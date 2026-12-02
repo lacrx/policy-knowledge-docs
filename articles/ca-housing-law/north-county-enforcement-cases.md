@@ -29,7 +29,7 @@ last-updated: 2026-12-01
 
 ## Overview
 
-[ca-housing-enforcement](ca-housing-enforcement.md) describes enforcement in general terms. This article holds the local cases behind it, each with its source meeting so it can be pulled and cited. Every case here comes from adopted minutes or agenda packets, except where a verification flag says otherwise.
+[ca-housing-enforcement](ca-housing-enforcement.md) describes enforcement in general terms. This article holds the local cases behind it, each with its source meeting so it can be pulled and cited. Every case here comes from adopted minutes, agenda packets and the letters attached to them.
 
 ---
 
@@ -73,6 +73,16 @@ The applicant is suing: *Lazier v. City of Del Mar*, San Diego Superior Court No
 
 **Project.** 448 apartments (358 market rate, 90 low-income) at 185-225 Quail Gardens Drive, a housing element site. The Planning Commission approved it on October 3, 2024 (Resolution PC 2024-28). Two groups appealed: SAFER and Encinitas Citizens for Responsible Development.
 
+**What HCD actually wrote.** On February 5, 2025, the Housing Accountability Unit (Shannan West) sent the council a "Letter of Support and Technical Assistance." It was Attachment 22 to the February 12 staff report. HCD said "delaying action or denying the Project may result in the violation of one or more state housing laws" and urged the council to uphold the approval. It made five points:
+
+- **Housing element.** The site was in two consecutive housing element inventories and is nearly 11% of the city's 838-unit lower-income RHNA. "Failing to act in accordance with the policies and programs included the City's housing element may jeopardize its compliance with Housing Element Law" (Gov. Code § 65585(i)).
+- **Density bonus.** The 90 low-income units entitle the project to a 50% bonus, three concessions and unlimited waivers. It asked for 25%, no concessions and four waivers (§ 65915).
+- **HAA.** Denial or lower density needs written findings of a specific, adverse impact on health or safety that cannot be mitigated (§ 65589.5(d), (j)). The Planning Commission found none.
+- **Five-hearing rule.** Three Planning Commission hearings and the November 20, 2024 council hearing already counted. Any hearing after February 12 "would violate the five-hearing rule" (§ 65905.5(a)).
+- **Enforcement.** HCD "may notify the California Office of the Attorney General that the local government is in violation of state law" (§ 65585(j)).
+
+The letter never uses the words "decertification" or "builder's remedy." That reading came from the city's own housing counsel. Barbara Kautz's February 7, 2025 memo listed "De-Certification of the Housing Element and Exposure to the 'Builder's Remedy'" as the most serious risk, calling it "a truly draconian penalty." She noted that HCD had threatened the city's housing element at least three times before, and had revoked Portola Valley's with no notice. She also cited the $10,000-a-month penalty effective January 1, 2025.
+
 **The vote.** On February 12, 2025, the council elected in 2024 on a "stop development" platform took five motions:
 
 | Motion | Result |
@@ -87,13 +97,7 @@ Deputy Mayor Lyndes was recused because her employer worked on the project.
 
 **The statement.** The adopted motion added this to Resolution 2025-10: "This decision is based on unavoidable ramifications of state housing policies coupled with credible threats from HCD that will result in unavoidable and even greater harm to the City's environment, traffic, flooding, environment, and community character. ... We are approving this project under duress and only because the credible threats made by HCD and the State leave us no choice. A 'Sophie's Choice' is not a choice."
 
-**The lesson.** The council put in its own resolution that it approved because of HCD. Shaffer moved to deny the project, then voted to approve it on the second try. That is the anticipatory compliance pattern on the record. See the anticipatory compliance section of [ca-housing-enforcement](ca-housing-enforcement.md) and [infrastructure-backlash-cycle](../political-landscape/infrastructure-backlash-cycle.md).
-
----
-
-## Verification Flags
-
-- The council's resolution cites "credible threats from HCD", but no HCD letter on Quail Meadows is in the record. Press coverage (Voice of San Diego, March 7, 2025) says HCD warned of decertification and builder's remedy exposure. Request the HCD correspondence before quoting what HCD said.
+**The lesson.** The council put in its own resolution that it approved because of HCD. Shaffer moved to deny the project, then voted to approve it on the second try. That is the anticipatory compliance pattern on the record. Note what did the work. It was a five-page technical assistance letter with a soft "may jeopardize" line, plus the city's own counsel spelling out what decertification would mean. HCD did not have to threaten decertification in so many words. See the anticipatory compliance section of [ca-housing-enforcement](ca-housing-enforcement.md) and [infrastructure-backlash-cycle](../political-landscape/infrastructure-backlash-cycle.md).
 
 ---
 
@@ -104,4 +108,5 @@ Deputy Mayor Lyndes was recused because her employer worked on the project.
 - City of Del Mar, council packet November 10, 2026, Item 9 (North Bluff rezone; HCD Corrective Action letter of October 16, 2026).
 - City of Carlsbad, Traffic and Mobility Commission packets 2020-2026 (HCD opinion of April 17, 2020, Exhibit 2); Planning Commission May 19, 2021 (HCD letter of February 23, 2021); Growth Management Citizens Committee April 28, 2022.
 - City of Encinitas, council minutes February 12, 2025, Item 10A (approved March 12, 2025, Item 8B).
-- Voice of San Diego, "Encinitas is banking on the state to let them limit housing but lawmakers aren't interested," March 7, 2025.
+- HCD Housing Accountability Unit, "Letter of Support and Technical Assistance for the Housing Development Project located at 185, 195, 211, and 225 Quail Gardens Drive," February 5, 2025. Encinitas council packet February 12, 2025, Item 10A, Attachment 22 (Granicus clip 3419, meta 181803).
+- Barbara E. Kautz (Goldfarb & Lipman), memorandum "Issues Raised Regarding Quail Meadows Apartments Development," February 7, 2025. Same packet, Item 10A memorandum (Granicus clip 3419, meta 181772).
