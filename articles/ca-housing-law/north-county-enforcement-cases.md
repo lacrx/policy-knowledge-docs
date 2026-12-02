@@ -71,14 +71,29 @@ The applicant is suing: *Lazier v. City of Del Mar*, San Diego Superior Court No
 
 ## Quail Meadows, Encinitas
 
-On February 12, 2025, the Encinitas council denied an appeal and upheld the Planning Commission's approval of Quail Meadows. The project has 448 homes, 90 of them affordable. This was the council elected in 2024 on a "stop development" platform. Press coverage reports that HCD had warned rejection risked decertification and builder's remedy exposure, and the mayor called the vote a "Sophie's choice." See the anticipatory compliance section of [ca-housing-enforcement](ca-housing-enforcement.md) and [infrastructure-backlash-cycle](../political-landscape/infrastructure-backlash-cycle.md).
+**Project.** 448 apartments (358 market rate, 90 low-income) at 185-225 Quail Gardens Drive, a housing element site. The Planning Commission approved it on October 3, 2024 (Resolution PC 2024-28). Two groups appealed: SAFER and Encinitas Citizens for Responsible Development.
+
+**The vote.** On February 12, 2025, the council elected in 2024 on a "stop development" platform took five motions:
+
+| Motion | Result |
+|--------|--------|
+| Shaffer: grant the appeals, deny the project | Failed for lack of a second |
+| Ehlers: deny the appeals, with an "under duress" statement | Failed for lack of a second |
+| Shaffer/O'Hara: grant the appeals, deny the project | Withdrawn after discussion |
+| Ehlers/Shaffer: deny the appeals (Resolution 2025-10) | Failed 2-2 (Ehlers, San Antonio for; O'Hara, Shaffer against). Three votes were needed |
+| Ehlers/Shaffer: the same motion, again | **Carried 3-1.** Ehlers, San Antonio and Shaffer for; O'Hara against |
+
+Deputy Mayor Lyndes was recused because her employer worked on the project.
+
+**The statement.** The adopted motion added this to Resolution 2025-10: "This decision is based on unavoidable ramifications of state housing policies coupled with credible threats from HCD that will result in unavoidable and even greater harm to the City's environment, traffic, flooding, environment, and community character. ... We are approving this project under duress and only because the credible threats made by HCD and the State leave us no choice. A 'Sophie's Choice' is not a choice."
+
+**The lesson.** The council put in its own resolution that it approved because of HCD. Shaffer moved to deny the project, then voted to approve it on the second try. That is the anticipatory compliance pattern on the record. See the anticipatory compliance section of [ca-housing-enforcement](ca-housing-enforcement.md) and [infrastructure-backlash-cycle](../political-landscape/infrastructure-backlash-cycle.md).
 
 ---
 
 ## Verification Flags
 
-- The Quail Meadows vote count is not in the pipeline's record. The Planning Commission minutes of February 20, 2025 report only the outcome. Pull the February 12, 2025 council minutes before citing a tally.
-- The HCD warning on Quail Meadows comes from press coverage (Voice of San Diego, March 7, 2025), not from an HCD letter in the record.
+- The council's resolution cites "credible threats from HCD", but no HCD letter on Quail Meadows is in the record. Press coverage (Voice of San Diego, March 7, 2025) says HCD warned of decertification and builder's remedy exposure. Request the HCD correspondence before quoting what HCD said.
 
 ---
 
@@ -88,5 +103,5 @@ On February 12, 2025, the Encinitas council denied an appeal and upheld the Plan
 - City of Del Mar, council minutes May 19, 2026 (in the June 2, 2026 packet), Item 8; red-dot correspondence May 19, 2026.
 - City of Del Mar, council packet November 10, 2026, Item 9 (North Bluff rezone; HCD Corrective Action letter of October 16, 2026).
 - City of Carlsbad, Traffic and Mobility Commission packets 2020-2026 (HCD opinion of April 17, 2020, Exhibit 2); Planning Commission May 19, 2021 (HCD letter of February 23, 2021); Growth Management Citizens Committee April 28, 2022.
-- City of Encinitas, Planning Commission minutes February 20, 2025.
+- City of Encinitas, council minutes February 12, 2025, Item 10A (approved March 12, 2025, Item 8B).
 - Voice of San Diego, "Encinitas is banking on the state to let them limit housing but lawmakers aren't interested," March 7, 2025.

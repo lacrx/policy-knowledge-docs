@@ -6,6 +6,7 @@ topics:
   - sb-79
   - density-bonus
   - housing-element
+  - builders-remedy
   - adu-law
   - obstruction-patterns
 skills:
@@ -121,9 +122,7 @@ Court-ordered compliance / rezoning
 
 ## Anticipatory Compliance: The Threat Does the Work
 
-The case law above shows what happens when cities litigate and lose. It may understate enforcement's reach, because much compliance never reaches a court. The working hypothesis is that an HCD warning about housing element certification can be enough on its own, even against councils elected to resist state mandates. So far it rests on one documented case, with the HCD warning sourced to press coverage. See the verification flags in [north-county-enforcement-cases](north-county-enforcement-cases.md).
-
-The example is Quail Meadows in Encinitas (February 2025); details are in the cases article.
+The case law above shows what happens when cities litigate and lose. It may understate enforcement's reach, because much compliance never reaches a court. The working hypothesis is that an HCD warning about housing element certification can be enough on its own, even against councils elected to resist state mandates. So far it rests on one documented case. In Quail Meadows (Encinitas, February 2025), the council wrote into its approval resolution that it acted "under duress" because of "credible threats from HCD". The vote and sources are in [north-county-enforcement-cases](north-county-enforcement-cases.md).
 
 **Why it would work.** In law, the builder's remedy applies whenever the housing element is out of compliance. That removes discretion wholesale instead of penalizing one decision. In practice, cities still contest whether a project qualifies, and Seaside Ridge (Del Mar) has been in dispute since 2022. The table compares the legal exposure, not the speed of relief:
 
@@ -187,7 +186,7 @@ These patterns are generalizable across California cities. Specific local instan
 | **Weaponized neglect** | Don't build sidewalks → claim no walking path → exclude parcels from mandate | State definition of walking distance; PRA data on actual conditions |
 | **Administrative limbo** | Deem a builder's remedy application "not submitted" or incomplete indefinitely, so no appealable decision exists | AG treats sustained incompleteness as an effective disapproval under § 65589.5; § 65914.2 advisories can trigger HAA fines (Seaside Ridge, Del Mar) |
 | **Facilities moratorium** | Halt permits in a zone when a traffic or facility standard is not met | § 66300 bars moratoria without an imminent health-and-safety threat and HCD approval; HCD rejected a level-of-service trigger (Carlsbad, 2020) |
-| **Constitutional escape hatch** | Endorse a state ballot initiative to let local law override state housing law, deferring compliance until it passes | Our Neighborhood Voices failed to qualify for the 2022, 2024 and 2026 ballots; no legal effect in the meantime and no deadline tolling |
+| **Constitutional escape hatch** | Endorse a state ballot initiative to let local law override state housing law, deferring compliance until it passes | No legal effect until passed and no deadline tolling; Our Neighborhood Voices has repeatedly failed to qualify (see [infrastructure-backlash-cycle](../political-landscape/infrastructure-backlash-cycle.md)) |
 | **Voter-approval zoning requirement** | Charter or initiative measure requiring a public vote for any density or height increase, so every upzoning becomes a ballot campaign | Untested against 6th- and 7th-cycle rezoning deadlines; the AB 1398 consequence attaches regardless of local process. Encinitas Prop A (2013) is the model case |
 | **Revenue misdirection** | Claim new revenue "reinvested in X" while it flows to General Fund first | Budget line-item analysis, IBA reports |
 
@@ -215,5 +214,3 @@ When evaluating a city's legal exposure, check:
 - HCD March 2026 MPO Advisory on SB 79 train counting
 - YIMBY Law litigation tracker
 - CalHDF enforcement letters archive
-- "Encinitas is banking on the state to let them limit housing but lawmakers aren't interested." Voice of San Diego, March 7, 2025.
-- "North County cities are conforming to state housing laws but working to change them behind the scenes." Voice of San Diego, December 29, 2025.

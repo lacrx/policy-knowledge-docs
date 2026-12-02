@@ -75,7 +75,7 @@ If the station slips past the housing element period, Carlsbad has a shortfall t
 
 ## NCTD's Position on Density
 
-NCTD voted 9-0 on March 19, 2026 to oppose any expansion of SB 79 and to support delaying it to the next RHNA cycle. See [north-county-sb79-implementation](../ca-housing-law/north-county-sb79-implementation.md). NCTD is a landlord that gains from density on its own land. Yet it opposed the law that raises that land's value. Its member cities sit on its board, which explains much of the conflict.
+In March 2026 NCTD's board voted to oppose expanding SB 79 and to support delaying it; the vote is in [north-county-sb79-implementation](../ca-housing-law/north-county-sb79-implementation.md). NCTD is a landlord that gains from density on its own land. Yet it opposed the law that raises that land's value. Its member cities sit on its board, which explains much of the conflict.
 
 ---
 

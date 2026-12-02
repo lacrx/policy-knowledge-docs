@@ -14,7 +14,7 @@ Aliases: bike lane business impact, bike lanes kill businesses, parking removal 
 Skills: _(none)_
 Aliases: apartment safety, multi-family fire safety, surfside condo collapse, building code comparison, dense housing safety
 
-## ca-housing-law / rhna-compliance / sb-79 / density-bonus / housing-element / adu-law / obstruction-patterns
+## ca-housing-law / rhna-compliance / sb-79 / density-bonus / housing-element / builders-remedy / adu-law / obstruction-patterns
 
 **ca-housing-enforcement** → [ca-housing-enforcement](articles/ca-housing-law/ca-housing-enforcement.md)
 Skills: draft-pra-request
@@ -170,7 +170,7 @@ Aliases: filing freeze analysis, density cap impact, development application ana
 Skills: _(none)_
 Aliases: dsa housing, democratic socialists housing, dsa supply skepticism, dsa anti-market housing, dsa marxist takeover, dsa housing resolution, engels housing question dsa, dsa factional composition, red star caucus, bread and roses caucus
 
-## political-landscape / active-transport / bike-infrastructure / obstruction-patterns / housing-advocacy / local-control / electoral-strategy
+## political-landscape / active-transport / bike-infrastructure / obstruction-patterns / housing-advocacy
 
 **infrastructure-backlash-cycle** → [infrastructure-backlash-cycle](articles/political-landscape/infrastructure-backlash-cycle.md)
 Skills: _(none)_
