@@ -30,7 +30,8 @@ related:
   - oceanside-density-cap-findings
   - oceanside-inclusionary-housing
   - fiscal-productivity
-last-updated: 2026-11-30
+  - north-county-sb79-implementation
+last-updated: 2026-12-01
 ---
 
 # CCC-Oceanside Correspondence: Downtown Density Cap LCPA
@@ -156,7 +157,7 @@ Etrakit discretionary filing data and APR Table A confirm the density cap killed
 
 **SM#3 creates a Coastal Act shield** (per ca-housing-enforcement KB obstruction patterns). The savings clause allows denial of density bonus waivers on coastal resource grounds, routing state mandate overrides through CCC. This extends beyond the density cap itself. It is a permanent mechanism in the certified LCP.
 
-**SB 79 collision (effective July 2026):** Oceanside Transit Center likely qualifies as Tier 1 (120 du/acre, 75ft height). The 86 du/acre cap is below SB 79 Tier 1 density for adjacent parcels. SM#3's Coastal Act savings clause may be used to argue Coastal Act authority supersedes SB 79 transit density mandates. SB 79 does not explicitly address Coastal Act tension. After Jan 1, 2027, denials face HAA presumption of violation in high-resource areas ($10,000/unit minimum, 5x bad faith multiplier). Full analysis in [oceanside-density-cap-findings](oceanside-density-cap-findings.md).
+**SB 79 collision (effective July 2026):** Oceanside Transit Center likely qualifies as Tier 1 (120 du/acre, 75ft height), though the city disputes this and has deferred its sites; see [north-county-sb79-implementation](../ca-housing-law/north-county-sb79-implementation.md). The 86 du/acre cap is below SB 79 Tier 1 density for adjacent parcels. SM#3's Coastal Act savings clause may be used to argue Coastal Act authority supersedes SB 79 transit density mandates. SB 79 does not explicitly address Coastal Act tension. After Jan 1, 2027, denials face HAA presumption of violation in high-resource areas ($10,000/unit minimum, 5x bad faith multiplier). Full analysis in [oceanside-density-cap-findings](oceanside-density-cap-findings.md).
 
 ## Key Personnel
 

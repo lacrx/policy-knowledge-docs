@@ -32,7 +32,8 @@ related:
   - policy-impact-filing-analysis
   - supply-skepticism-rebuttal
   - fiscal-productivity
-last-updated: 2026-11-30
+  - north-county-sb79-implementation
+last-updated: 2026-12-01
 ---
 
 # Oceanside Density Cap: Cross-Verified Findings
@@ -104,7 +105,7 @@ SM#3 creates exactly this mechanism. While framed as adding density bonus provis
 
 Before SM#3, the Downtown District had no DBL provisions at all, and the City applied state DBL directly. The gap was real. But the "fix" routes every density bonus application through a Coastal Act review that can override state housing mandates. The New Commune v. Redondo Beach case (2024) opened this door; SM#3 builds the doorframe.
 
-This matters for SB 79 (effective July 2026). Oceanside Transit Center qualifies as Tier 1 (120 du/acre, 75ft adjacent). If the City uses SM#3's Coastal Act savings clause to deny density bonus projects that exceed 86 du/acre base density on coastal resource grounds, the cap is effectively preserved despite state preemption.
+This matters for SB 79 (effective July 2026). Advocates argue Oceanside Transit Center qualifies as Tier 1 (120 du/acre, 75ft adjacent); the city and NCTD treat it as Tier 2, and the city has deferred its sites. See [north-county-sb79-implementation](../ca-housing-law/north-county-sb79-implementation.md). If the City uses SM#3's Coastal Act savings clause to deny density bonus projects that exceed 86 du/acre base density on coastal resource grounds, the cap is effectively preserved despite state preemption.
 
 ### SB 330 Violation (5,500 Unit Cap)
 

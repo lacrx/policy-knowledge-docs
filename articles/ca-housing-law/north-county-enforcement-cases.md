@@ -1,0 +1,92 @@
+---
+title: North County Housing Enforcement Cases
+topics:
+  - ca-housing-law
+  - builders-remedy
+  - housing-element
+  - obstruction-patterns
+  - sb-330
+skills:
+  - draft-pra-request
+summary: >
+  Worked local cases for the enforcement patterns in ca-housing-enforcement: Del Mar's Seaside Ridge builder's remedy dispute and AG letters, Del Mar's Fairgrounds contingency rezone, Carlsbad's growth-management moratorium found impermissible under SB 330, and Encinitas's Quail Meadows approval.
+aliases:
+  - seaside ridge
+  - lazier v. del mar
+  - del mar builders remedy
+  - carlsbad growth management moratorium
+  - proposition e carlsbad
+  - quail meadows
+related:
+  - ca-housing-enforcement
+  - north-county-sb79-implementation
+  - rezoning-compliance
+  - infrastructure-backlash-cycle
+last-updated: 2026-12-01
+---
+
+# North County Housing Enforcement Cases
+
+## Overview
+
+[ca-housing-enforcement](ca-housing-enforcement.md) describes enforcement in general terms. This article holds the local cases behind it, each with its source meeting so it can be pulled and cited. Every case here comes from adopted minutes or agenda packets, except where a verification flag says otherwise.
+
+---
+
+## Seaside Ridge, Del Mar (Builder's Remedy)
+
+**Project.** 259 rental homes at 929 Border Avenue on the North Bluff, owned by Carol Lazier. The mix is 42 lower-income, 43 moderate-income, 88 market-rate and 86 density bonus units. The preliminary application was filed in October 2022, while Del Mar had no compliant housing element, and the full application in March 2023.
+
+**The city's tactic.** Del Mar treated the preliminary application as "not submitted" and the full application as incomplete. It cited changes in square footage between filings, Coastal Act compliance, CEQA documents and fees. The result was no final decision anyone could appeal.
+
+**State response:**
+
+| Date | Action |
+|------|--------|
+| Aug 15, 2023 | HCD's Housing Accountability Unit closed its first complaint review with no further action |
+| Dec 5, 2025 | Attorney General letter: the "sustained practice" of deeming the application incomplete or not submitted "is untenable" |
+| Feb 13, 2026 | AG written advisory under Gov. Code § 65914.2: the "ongoing effective disapproval" violates § 65589.5(d), (f)(6)(E) and (k)(1)(A)(ii)(IV) |
+| May 13, 2026 | Applicant's counsel (Sheppard Mullin) files a notice that the coastal permit is deemed approved under the Permit Streamlining Act, Gov. Code § 65956(b) |
+| May 19, 2026 | Council adopts Resolution 2026-035, denying the application as incomplete, 4-0 |
+
+The applicant is suing: *Lazier v. City of Del Mar*, San Diego Superior Court No. 25CU058363C, on closed-session agendas through October 2026.
+
+**The lesson.** The AG's February 2026 letter states the rule plainly. A city "cannot continue to hold the application in administrative limbo to avoid taking a final administrative action." Indefinite incompleteness is itself a disapproval. Since January 1, 2026, § 65914.2 as amended can trigger HAA fines and fee-shifting after an AG advisory like this one. Del Mar's answer was to issue a formal denial, which makes the case reviewable on the merits.
+
+**Fairgrounds fallback.** Del Mar's housing element relied on affordable housing at the Fairgrounds (Program 3A), with the North Bluff as the contingency (Program 1E). On August 18, 2026, the 22nd District Agricultural Association board ended the negotiating agreement. On October 16, 2026, HCD sent a Corrective Action letter. The city must now complete the Program 1E rezone for a 54-unit RHNA shortfall on the North Bluff or South Stratford. On November 10, 2026, the council expanded the rezone to 20-25 du/ac by right. The Seaside Ridge site is part of that land.
+
+---
+
+## Carlsbad Growth Management Moratorium (SB 330)
+
+**The tool.** Carlsbad's 1986 Growth Management Program (Proposition E) caps the city at 54,599 homes and sets facility standards for each zone. Under CMC § 21.90.080, when a standard is not met, "no development permits or building permits shall be issued within the local zone."
+
+**HCD's answer.** In 2020, the city asked HCD whether it could enforce a moratorium in Local Facilities Management Zone 15. Four streets there missed the vehicle level-of-service D standard. HCD's April 17, 2020 opinion said such a moratorium "would be impermissible under Government Code Section 66300." Traffic congestion is not an imminent threat to health and safety, and no moratorium is enforceable without HCD approval under § 66300(b)(1)(B)(ii). A February 23, 2021 technical assistance letter found the citywide and quadrant caps impermissible too, under § 66300(b)(1)(D).
+
+**The city complied.** Resolutions 2020-104 through 2020-106 and 2020-208 (October 20, 2020) found the moratorium provisions unenforceable. Resolution 2021-074 (April 6, 2021) suspended the caps. Every annual monitoring report since then repeats the finding, most recently in February and March 2026. The GMP update meant to bring the program into line was started in 2022 and was still unfinished in May 2026.
+
+**The lesson.** A voter-approved growth cap does not survive § 66300, and a traffic standard is not a health-and-safety finding. Ask any city with a facilities-based moratorium for its HCD correspondence, and cite Carlsbad's.
+
+---
+
+## Quail Meadows, Encinitas
+
+On February 12, 2025, the Encinitas council denied an appeal and upheld the Planning Commission's approval of Quail Meadows. The project has 448 homes, 90 of them affordable. This was the council elected in 2024 on a "stop development" platform. Press coverage reports that HCD had warned rejection risked decertification and builder's remedy exposure, and the mayor called the vote a "Sophie's choice." See the anticipatory compliance section of [ca-housing-enforcement](ca-housing-enforcement.md) and [infrastructure-backlash-cycle](../political-landscape/infrastructure-backlash-cycle.md).
+
+---
+
+## Verification Flags
+
+- The Quail Meadows vote count is not in the pipeline's record. The Planning Commission minutes of February 20, 2025 report only the outcome. Pull the February 12, 2025 council minutes before citing a tally.
+- The HCD warning on Quail Meadows comes from press coverage (Voice of San Diego, March 7, 2025), not from an HCD letter in the record.
+
+---
+
+## References
+
+- City of Del Mar, special meeting packet August 3, 2026, Item 1 (AG letters of December 5, 2025 and February 13, 2026; city response).
+- City of Del Mar, council minutes May 19, 2026 (in the June 2, 2026 packet), Item 8; red-dot correspondence May 19, 2026.
+- City of Del Mar, council packet November 10, 2026, Item 9 (North Bluff rezone; HCD Corrective Action letter of October 16, 2026).
+- City of Carlsbad, Traffic and Mobility Commission packets 2020-2026 (HCD opinion of April 17, 2020, Exhibit 2); Planning Commission May 19, 2021 (HCD letter of February 23, 2021); Growth Management Citizens Committee April 28, 2022.
+- City of Encinitas, Planning Commission minutes February 20, 2025.
+- Voice of San Diego, "Encinitas is banking on the state to let them limit housing but lawmakers aren't interested," March 7, 2025.
