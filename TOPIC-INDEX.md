@@ -146,6 +146,12 @@ Aliases: vienna social housing, gemeindebau, austrian housing model, gbv limited
 Skills: _(none)_
 Aliases: apr estimation, housing proposal estimation, permit-based estimation, proposal proxy
 
+## land-use-analysis / family-housing / school-enrollment / neighborhood-ranking
+
+**family-neighborhood-metrics** → [family-neighborhood-metrics](articles/land-use-analysis/family-neighborhood-metrics.md)
+Skills: _(none)_
+Aliases: school stability, enrollment stability, kids staying, family flight, child share change
+
 ## land-use-analysis / municipal-fiscal / density / infrastructure-costs / fiscal-impact / sprawl-economics
 
 **fiscal-productivity** → [fiscal-productivity](articles/land-use-analysis/fiscal-productivity.md)
