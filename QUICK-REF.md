@@ -28,6 +28,7 @@
 | housing-models, rent-regulation, international-housing, construction-innovation, cautionary-tale | [sweden-housing-model](articles/housing-models/sweden-housing-model.md) | _(none)_ |
 | housing-models, social-housing, vienna-model, international-housing, rent-regulation, public-land-banking | [vienna-model](articles/housing-models/vienna-model.md) | _(none)_ |
 | apr-methodology, housing-proposals, land-use-analysis | [apr-proposal-estimation](articles/land-use-analysis/apr-proposal-estimation.md) | _(none)_ |
+| land-use-analysis, family-housing, school-enrollment, neighborhood-ranking | [family-neighborhood-metrics](articles/land-use-analysis/family-neighborhood-metrics.md) | _(none)_ |
 | land-use-analysis, municipal-fiscal, density, infrastructure-costs, fiscal-impact, sprawl-economics | [fiscal-productivity](articles/land-use-analysis/fiscal-productivity.md) | [fetch-policy-bundle](skills/fetch-policy-bundle.md) |
 | transit-oriented-development, public-land-banking, housing-supply, sb-79 | [nctd-station-redevelopment](articles/land-use-analysis/nctd-station-redevelopment.md) | [draft-pra-request](skills/draft-pra-request.md) |
 | land-use-analysis, density-caps, permit-analysis, obstruction-patterns, policy-impact | [policy-impact-filing-analysis](articles/land-use-analysis/policy-impact-filing-analysis.md) | _(none)_ |
