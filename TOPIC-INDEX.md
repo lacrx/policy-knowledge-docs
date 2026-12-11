@@ -86,6 +86,12 @@ Aliases: europe housing crisis, us vs europe housing, european nimby, transatlan
 Skills: _(none)_
 Aliases: european rent control, rent regulation comparison, rent control by country, vacancy decontrol, mietpreisbremse, bruksvärdessystemet
 
+## housing-advocacy / rebuttal-method / source-quality / missing-middle
+
+**judging-claims-on-merit** → [judging-claims-on-merit](articles/housing-advocacy/judging-claims-on-merit.md)
+Skills: _(none)_
+Aliases: weighing sources, false balance, both sides, how to rebut a commenter, only two ways to add housing supply, missing middle evidence
+
 ## housing-advocacy / housing-supply / supply-skepticism / filtering / vacancy-chains / gentrification / displacement / zoning-reform / affordability
 
 **supply-skepticism-rebuttal** → [supply-skepticism-rebuttal](articles/housing-advocacy/supply-skepticism-rebuttal.md)
