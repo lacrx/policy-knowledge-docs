@@ -284,7 +284,7 @@ The question is never "build vs. don't build." It is "build vs. the consequences
 | Skeptic Claim | Evidence | Verdict |
 |---------------|----------|---------|
 | New housing doesn't help low-income people | Vacancy chains reach low-income households within 2-6 years (Mast 2023, Bratu et al. 2023, Fang et al. 2025) | **Refuted** |
-| New housing causes gentrification/displacement | Displacement risk falls 17% near new construction; rents fall 2-7% locally (Pennington 2021, Asquith et al. 2023) | **Refuted** |
+| New housing causes gentrification/displacement | Displacement risk falls 17% near new construction; rents fall 2-7% locally (Pennington 2021, Asquith et al. 2023). Neighborhood change itself raises renter moves modestly nationally (Brummet & Reed 2019 WP) and more in constrained metros (Qiang, Timmins & Wang, unpublished), which points at the shortage, not new buildings. | **Refuted for new buildings; real where supply is blocked** |
 | Induced demand negates supply benefits | 60-70% of movers are local; new housing captures existing demand (Mast 2023, Phillips 2026) | **Refuted** |
 | Land scarcity makes supply irrelevant | Regulatory constraints, not physical land, are the binding constraint; permitting = 1/3 of price gap (Soltas/Gruber 2026) | **Refuted** |
 | Neighborhood effects are harmful | Peer-reviewed studies find net rent decreases (Asquith/Mast/Reed 2023 ReStat, Li 2022 JEG, Mense 2025 JPE Macro). One peer-reviewed study (Damiano/Frenier 2026 JUA) finds bottom-tercile nearby rents may rise short-term. Weight of evidence: net negative. | **Refuted (with nuance)** |
