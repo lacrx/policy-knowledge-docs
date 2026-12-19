@@ -36,7 +36,7 @@ related:
   - montreal-housing-model
   - europe-vs-us-housing-crisis
   - ca-housing-enforcement
-last-updated: 2026-07-17
+last-updated: 2026-12-18
 ---
 
 # Supply Skepticism: What the Evidence Actually Shows
@@ -132,6 +132,18 @@ Every peer-reviewed causal study that has tested this finds the supply effect do
 - Pennington (working paper): net -2% rents within 100m
 
 **One contested finding:** Damiano & Frenier (2026, *Journal of Urban Affairs* — peer-reviewed) found that in Minneapolis, bottom-tercile-rent buildings near new luxury construction saw rents *rise* ~6.7%, while top-tercile buildings saw rents fall 1.7%. This suggests the amenity effect may dominate the supply effect *specifically for the lowest-quality nearby units* in the short run. However, Asquith/Mast/Reed studied the same question (new construction in low-income areas) in 11 cities with stronger identification and found the opposite — rents fell across all nearby segments. The weight of evidence favors net rent reduction, but this remains the most legitimate area of empirical disagreement.
+
+### Where Neighborhood Change Does Displace Renters
+
+Ding, Hwang & Divringi (2016) found less-advantaged residents "no more likely to move" from gentrifying neighborhoods. That is one city's average. In supply-constrained metros, the effect is real. Concede it, then point to its cause.
+
+| Study | Location | Method | Finding | Status |
+|-------|----------|--------|---------|--------|
+| **Brummet & Reed (2019)** | 100 largest US metros | Census microdata following original residents; OLS with Oster bounds. | Gentrification raises moves by less-educated renters 4 to 6 points on a 60% ten-year base, "at most ... around 10 percent" (p. 22). Movers do not land in worse neighborhoods. Stayers see 7 points less exposure to poverty, and owners gain house value. | **Working paper** (Philadelphia Fed WP 19-30, [free PDF](https://www.philadelphiafed.org/-/media/frbp/assets/working-papers/2019/wp19-30.pdf)) |
+| **Qiang, Timmins & Wang** | Los Angeles County | Individual address histories in gentrifying vs. other tracts. | Lower-income renters are significantly more likely to exit gentrifying tracts, and move to tracts with lower school quality and higher crime. Lower-income owners stay and gain. | **Unpublished.** The public version is Qiang's 2017 Duke honors thesis ([PDF](https://sites.duke.edu/econhonors/files/2017/04/qiang2017.pdf)). Treat as weak until published. |
+| **Dawkins (2022)** | US counties, 2009-2016 | County panel regressions on eviction filings. | Counties with more restrictive land-use regulation have higher eviction filing rates; counties with more elastic supply have lower ones. | **Peer-reviewed** (*Journal of Planning Education and Research*). Correlational. |
+
+**Reading:** displacement from neighborhood change is small where housing can be built and real where it cannot. Los Angeles is among the most supply-constrained markets in the US. The finding is evidence for the shortage as the cause, which is the supply argument, not an exception to it. The causal studies above (Asquith/Mast/Reed, Pennington) show new buildings lower nearby rents and displacement risk.
 
 ---
 
@@ -317,6 +329,7 @@ When you need to convince someone in 60 seconds:
 | Rosenthal, S. (2014). Are private markets and filtering a viable source of low-income housing? 104(2), 687-706. | *American Economic Review* | Filtering |
 | Ding, L., Hwang, J., & Divringi, E. (2016). Gentrification and residential mobility in Philadelphia. 61, 38-51. | *Regional Science and Urban Economics* | Displacement |
 | Diamond, R., McQuade, T., & Qian, F. (2019). The effects of rent control expansion on tenants, landlords, and inequality. 109(9), 3365-3394. | *American Economic Review* | Restriction → harm |
+| Dawkins, C. J. (2022). Land use regulations, housing supply, and county eviction filings. doi:10.1177/0739456X221118104 | *Journal of Planning Education and Research* | Restriction → evictions |
 
 ### Working Papers (Not Yet Peer-Reviewed)
 
@@ -329,6 +342,8 @@ These papers use strong methodology and are widely cited, but have not passed jo
 | Giacoletti, M., Korevaar, M., & Qian, F. (2025). How housing supply expansions reshape cities. SSRN 5840244. | USC / Erasmus / UNC. | Land use reform |
 | Gu, H. & Munro, D. (2025). Zoning reforms and housing affordability: Evidence from the Minneapolis 2040 Plan. SSRN 5347083. | Vanderbilt. | Land use reform |
 | Soltas, E. & Gruber, J. (2026). How costly is permitting in housing development? | MIT. | Regulatory costs |
+| Brummet, Q. & Reed, D. (2019). The effects of gentrification on the well-being and opportunity of original resident adults and children. WP 19-30. | Federal Reserve Bank of Philadelphia. | Displacement |
+| Qiang, A., Timmins, C., & Wang, W. Displacement and the consequences of gentrification. Draft; public version is Qiang (2017), Duke honors thesis. | Duke. | Displacement (constrained metro) |
 
 ### Media / Synthesis
 - Grabar, H. (2026). High-end construction really does help everyone. *The Atlantic*.
