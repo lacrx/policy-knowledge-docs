@@ -96,7 +96,7 @@ Aliases: weighing sources, false balance, both sides, how to rebut a commenter, 
 
 **supply-skepticism-rebuttal** → [supply-skepticism-rebuttal](articles/housing-advocacy/supply-skepticism-rebuttal.md)
 Skills: _(none)_
-Aliases: supply skepticism, does building housing lower rents, luxury housing affordability, market rate helps poor, vacancy chains, moving chains, filtering housing, induced demand housing, gentrification displacement evidence, does new construction cause gentrification, housing supply and affordability, supply skeptics wrong, build more housing evidence
+Aliases: supply skepticism, does building housing lower rents, luxury housing affordability, market rate helps poor, vacancy chains, moving chains, filtering housing, induced demand housing, gentrification displacement evidence, does new construction cause gentrification, housing supply and affordability, supply skeptics wrong, louie mondragon wieland, supply constraints do not explain, hsieh moretti misallocation, build more housing evidence
 
 ## housing-advocacy / yimby / zoning-reform / tenant-protections / housing-supply
 

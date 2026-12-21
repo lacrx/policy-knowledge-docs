@@ -27,6 +27,9 @@ aliases:
   - does new construction cause gentrification
   - housing supply and affordability
   - supply skeptics wrong
+  - louie mondragon wieland
+  - supply constraints do not explain
+  - hsieh moretti misallocation
   - build more housing evidence
 related:
   - yimby-policy-framework
@@ -36,7 +39,7 @@ related:
   - montreal-housing-model
   - europe-vs-us-housing-crisis
   - ca-housing-enforcement
-last-updated: 2026-12-18
+last-updated: 2026-12-21
 ---
 
 # Supply Skepticism: What the Evidence Actually Shows
@@ -116,10 +119,12 @@ This confuses correlation with causation. Developers build where rents are alrea
 | **Asquith, Mast & Reed (2023)** | 11 US cities | Large new apartment buildings in low-income areas, using microdata on rents and migration. | New buildings decreased nearby rents by 5-7% relative to slightly farther locations. Increased in-migration from low-income areas. Supply effect overwhelmed any amenity effect. | **Peer-reviewed** (*Review of Economics and Statistics*) |
 | **Li (2022)** | New York City | Microdata on new high-rises and surrounding rents/sales. | Every 10% increase in housing stock within 500ft reduced rents by 1%. Amenity effect existed but was dominated by supply effect. Net effect: rents fell. | **Peer-reviewed** (*Journal of Economic Geography*) |
 | **Ding, Hwang & Divringi (2016)** | Philadelphia | Credit bureau data tracking individual mobility in gentrifying vs. non-gentrifying neighborhoods. | Less-advantaged residents were *no more likely to move* from gentrifying neighborhoods than from non-gentrifying ones. | **Peer-reviewed** (*Regional Science and Urban Economics*) |
-| **Pennington (2021)** | San Francisco | Natural experiment: used building fires as random variation in where new housing gets built. Fires are random relative to housing demand. | Within 100m of new construction: rents fell 2%, displacement risk for current renters fell 17%. | **Working paper** (won 2021 UEA best student paper; widely cited but not yet journal-published) |
+| **Pennington (2021; revised Nov 2025)** | San Francisco | Natural experiment: serious building fires make new construction on the burned parcel 32 times more likely, and fires are unrelated to rent trends. Rents from archived Craigslist ads 2003-2017; individual address histories. | Nov 2025 draft: within 500m of a new market-rate project (average 14 units), rents fell $23-$43/month (1.2-2.3%) relative to trend, and moves to poorer zip codes fell 17%. Landlords of rent-controlled units within 100m were 31% less likely to file evictions. Permit filings within 100m more than doubled. Effects last at least four years. 100% affordable projects had no measurable spillover. | **Working paper** (won 2021 UEA best student paper; widely cited but not yet journal-published). [Nov 2025 draft, free PDF](https://static1.squarespace.com/static/5c51b33a5417fc03ad2b3fdb/t/6914f5de8c66691ed5595365/1762981342282/SF_Housing_Spillovers.pdf), titled "Rents, Movers, and Stayers". |
 | **Rollet (2025)** | New York City | Parcel-level building and zoning panel, quasi-experimental zoning reforms. | 10% increase in floorspace reduces rents by 4.2%. Effect continues declining for 10+ years after completion. Affordability benefits "largely accrue to households outside the rezoned neighborhoods" via migration spillovers. | **Working paper** (MIT; won 2025 European UEA best student paper) |
 
 **Note on Pennington:** This paper has an exceptionally clean identification strategy (building fires as random variation) and has been cited in multiple peer-reviewed publications. However, it remains a working paper and has not itself passed journal peer review. The core finding — that new construction reduces nearby displacement — is independently confirmed by Asquith/Mast/Reed (2023) in *Review of Economics and Statistics*, a top-5 economics journal. The conclusion does not depend on Pennington alone.
+
+**Concession in the same paper:** near new market-rate projects (within 100m), parcels gain about one more richer arrival per project. That is a 29.5% rise in her neighborhood-change measure. It fades to zero by 700m. It happens while rents and moves to poorer areas fall. So richer arrivals fill units others left by choice, not units people were pushed out of.
 
 ### The Amenity Effect Concern
 
@@ -129,7 +134,7 @@ Every peer-reviewed causal study that has tested this finds the supply effect do
 - Asquith/Mast/Reed (ReStat): net -5 to -7% nearby rents
 - Li (JEG): net negative despite measurable amenity effects
 - Mense (JPE Macro): entire rent distribution shifts down
-- Pennington (working paper): net -2% rents within 100m
+- Pennington (working paper): net -1.2 to -2.3% rents within 500m
 
 **One contested finding:** Damiano & Frenier (2026, *Journal of Urban Affairs* — peer-reviewed) found that in Minneapolis, bottom-tercile-rent buildings near new luxury construction saw rents *rise* ~6.7%, while top-tercile buildings saw rents fall 1.7%. This suggests the amenity effect may dominate the supply effect *specifically for the lowest-quality nearby units* in the short run. However, Asquith/Mast/Reed studied the same question (new construction in low-income areas) in 11 cities with stronger identification and found the opposite — rents fell across all nearby segments. The weight of evidence favors net rent reduction, but this remains the most legitimate area of empirical disagreement.
 
@@ -211,7 +216,7 @@ Peer-reviewed causal studies measuring neighborhood-level effects consistently f
 | Asquith/Mast/Reed (2023) | Nearby units | -5 to -7% | **Peer-reviewed** (ReStat) |
 | Li (2022) | 500ft buffer | -1% per 10% stock increase | **Peer-reviewed** (JEG) |
 | **Mense (2025)** | Local rent distribution | -0.4 to -0.7% per 1 new unit per 100 existing rental listings | **Peer-reviewed** (JPE Macro) |
-| Pennington (2021) | 100m radius | -2% | Working paper |
+| Pennington (2021; Nov 2025 draft) | 500m radius | -1.2 to -2.3% | Working paper |
 | Rollet (2025) | Neighborhood | -4.2% per 10% floorspace increase | Working paper |
 
 **Counterpoint:** Damiano & Frenier (2026, *Journal of Urban Affairs* — peer-reviewed) found bottom-tercile nearby rents *rose* in Minneapolis. See Argument #2 for discussion of this disagreement.
@@ -279,6 +284,26 @@ The question is never "build vs. don't build." It is "build vs. the consequences
 
 ---
 
+## Skeptic Argument #7: "Supply Constraints Don't Explain Prices Across Cities"
+
+### The Claim
+
+Louie, Mondragon & Wieland (San Francisco Fed working paper 2025-06, revised Feb 2026) study metros from 2000 to 2020. Income growth predicts the same growth in prices, housing and population whether a metro's supply elasticity is high or low. They conclude that relaxing regulatory supply constraints "may not affect housing affordability." It is the most-cited skeptic paper of 2025-2026.
+
+### Why It Does Not Carry the Weight Put on It
+
+- **It is contested on its own terms.** Murphy & Shaheen (Dallas Fed WP 2635, 2026) re-estimate the same supply equations. They get the opposite result: all six elasticity and constraint terms are positive and highly significant. Annual estimates from permit data agree. They cannot trace the difference to weighting or variable choice. Neither paper is peer reviewed, so the metro-level question is open, not settled for the skeptics.
+- **It leaves the local causal evidence alone.** It says Pennington and Li "identify the shape of the local demand curve". That is a different thing from its city-level supply slopes. The neighborhood results in Arguments #2 and #5 stand regardless of how this dispute resolves.
+- **Its proposed mechanism is quality, not quantity.** Rising incomes shift demand toward housing quality. That can look like inelastic supply. That is a reason elasticity measures are noisy, not evidence that adding units fails to lower rents.
+
+**Verdict:** unsupported as a refutation of supply. Cite it as the best current metro-level challenge, paired with Murphy & Shaheen.
+
+### Do Not Cite: "Zoning Cut US Growth by 36%"
+
+Hsieh & Moretti (2019, *AEJ: Macroeconomics*) estimated a growth cost of housing limits. Limits in three high-wage metros cut US growth by 36%, 1964-2009. Greaney (2026, same journal) found errors in their code. His replication of their counterfactual lowers output. Their results also depend on an arbitrary population unit. A corrected model still shows a gain, "two orders of magnitude smaller." The mechanism survives. Limits keep workers out of the most productive metros. The 36% figure does not. Skeptics will cite the correction if we use it.
+
+---
+
 ## Summary of Evidence
 
 | Skeptic Claim | Evidence | Verdict |
@@ -292,6 +317,7 @@ The question is never "build vs. don't build." It is "build vs. the consequences
 | Filtering takes too long | Chains operate in 2-6 years, not decades (Mast 2023, Bratu et al. 2023) | **Refuted** |
 | Entire rent distribution only shifts luxury segment | New supply shifts entire rent distribution down (Mense 2025, JPE Macro) | **Refuted** |
 | Restricting supply protects residents | Rent control caused 15% supply loss, raised citywide rents 5.1% (Diamond et al. 2019, AER) | **Refuted** |
+| Supply constraints don't explain metro prices | Louie, Mondragon & Wieland (2026 WP) find no difference by elasticity; Murphy & Shaheen (2026 WP) re-estimate and find large differences. Local causal studies unaffected. | **Unsupported; open at metro level** |
 
 ---
 
@@ -330,6 +356,8 @@ When you need to convince someone in 60 seconds:
 | Ding, L., Hwang, J., & Divringi, E. (2016). Gentrification and residential mobility in Philadelphia. 61, 38-51. | *Regional Science and Urban Economics* | Displacement |
 | Diamond, R., McQuade, T., & Qian, F. (2019). The effects of rent control expansion on tenants, landlords, and inequality. 109(9), 3365-3394. | *American Economic Review* | Restriction → harm |
 | Dawkins, C. J. (2022). Land use regulations, housing supply, and county eviction filings. doi:10.1177/0739456X221118104 | *Journal of Planning Education and Research* | Restriction → evictions |
+| Hsieh, C.-T. & Moretti, E. (2019). Housing constraints and spatial misallocation. 11(2), 1-39. | *AEJ: Macroeconomics* | Growth cost of zoning (headline corrected, see Greaney) |
+| Greaney, B. (2026). Housing constraints and spatial misallocation: Comment. 18(2), 409-428. doi:10.1257/mac.20230141 | *AEJ: Macroeconomics* | Correction of Hsieh & Moretti |
 
 ### Working Papers (Not Yet Peer-Reviewed)
 
@@ -337,7 +365,9 @@ These papers use strong methodology and are widely cited, but have not passed jo
 
 | Citation | Affiliation | Topic |
 |----------|-------------|-------|
-| Pennington, K. (2021). Does building new housing cause displacement? The supply and demand effects of construction in San Francisco. | US Census Bureau (formerly UC Berkeley). Won 2021 UEA best student paper. | Neighborhood effects / displacement |
+| Pennington, K. (2021). Does building new housing cause displacement? The supply and demand effects of construction in San Francisco. Revised as "Rents, Movers, and Stayers: The Spillover Effects of Construction in San Francisco" (Nov 2025). | US Census Bureau (formerly UC Berkeley). Won 2021 UEA best student paper. | Neighborhood effects / displacement |
+| Louie, S., Mondragon, J., & Wieland, J. (2026). Supply constraints do not explain house price and quantity growth across U.S. cities. FRBSF WP 2025-06, rev. Feb 2026. [Free PDF](https://www.frbsf.org/wp-content/uploads/wp2025-06.pdf). | UC Irvine / SF Fed. | Metro supply elasticity (skeptic) |
+| Murphy, A. & Shaheen, M. (2026). Supply constraints do explain house price and quantity growth across U.S. cities. Dallas Fed WP 2635. [Free PDF](https://www.dallasfed.org/-/media/documents/research/papers/2026/wp2635.pdf). | Federal Reserve Bank of Dallas. | Metro supply elasticity (reply) |
 | Rollet, V. (2025). Zoning and the dynamics of urban redevelopment. | MIT. Won 2025 European UEA best student paper. | Neighborhood effects / zoning reform |
 | Giacoletti, M., Korevaar, M., & Qian, F. (2025). How housing supply expansions reshape cities. SSRN 5840244. | USC / Erasmus / UNC. | Land use reform |
 | Gu, H. & Munro, D. (2025). Zoning reforms and housing affordability: Evidence from the Minneapolis 2040 Plan. SSRN 5347083. | Vanderbilt. | Land use reform |
