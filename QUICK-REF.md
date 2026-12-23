@@ -10,6 +10,7 @@
 | ca-housing-law, builders-remedy, housing-element, obstruction-patterns, sb-330 | [north-county-enforcement-cases](articles/ca-housing-law/north-county-enforcement-cases.md) | [draft-pra-request](skills/draft-pra-request.md) |
 | ca-housing-law, sb-79, obstruction-patterns, transit-oriented-development | [north-county-sb79-implementation](articles/ca-housing-law/north-county-sb79-implementation.md) | [draft-pra-request](skills/draft-pra-request.md) |
 | ca-housing-law, rhna-compliance, housing-element, obstruction-patterns | [rezoning-compliance](articles/ca-housing-law/rezoning-compliance.md) | [draft-pra-request](skills/draft-pra-request.md) |
+| ca-housing-law, sb-79, obstruction-patterns, transit-oriented-development | [sb79-hcd-ordinance-findings](articles/ca-housing-law/sb79-hcd-ordinance-findings.md) | [draft-pra-request](skills/draft-pra-request.md) |
 | coastal-zone, density-caps, policy-impact, obstruction-patterns, coastal-act, sb-79, density-bonus, fiscal-impact, housing-supply | [oceanside-density-cap-findings](articles/coastal-zone/oceanside-density-cap-findings.md) | _(none)_ |
 | coastal-zone, density-caps, coastal-act, density-bonus, sb-330, lcp-compliance, obstruction-patterns | [oceanside-density-cap-lcpa](articles/coastal-zone/oceanside-density-cap-lcpa.md) | _(none)_ |
 | coastal-zone, inclusionary-housing, coastal-act, lcp-compliance, obstruction-patterns | [oceanside-inclusionary-housing](articles/coastal-zone/oceanside-inclusionary-housing.md) | _(none)_ |
