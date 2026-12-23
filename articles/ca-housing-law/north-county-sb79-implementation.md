@@ -21,8 +21,9 @@ related:
   - nctd-station-redevelopment
   - rezoning-compliance
   - oceanside-density-cap-findings
+  - sb79-hcd-ordinance-findings
   - cpra-compliance
-last-updated: 2026-12-01
+last-updated: 2026-12-22
 ---
 
 # SB 79 Implementation in North San Diego County
@@ -65,7 +66,7 @@ The general patterns (tier manipulation, walking-path fabrication, creative defi
 | Habitat and wetland buffers | Maps them as "effectively undevelopable" by reference to General Plan Policy 5-12 | Same letter: a general plan policy cannot override state law |
 | Deferral to 2032 | Defers every Oceanside Transit Center zone site that is not exempt, using the low-resource-area provision (§ 65912.161(b)(1)); "latest possible date ... June 15, 2032" | HCD: see below |
 
-**HCD review.** Staff sent the draft to HCD on May 19, 2026. CP&DR (November 2, 2026) reports an HCD letter of October 15, 2026. HCD said it could not confirm the low-resource deferral for the Oceanside Transit Center area. The city's response is due in mid-December. The city must either amend the ordinance or adopt findings that it complies. Otherwise HCD notifies the Attorney General.
+**HCD review.** Staff sent the draft to HCD on May 19, 2026, and the enacted ordinance on July 20. HCD's letter of October 15, 2026 found the ordinance not in substantial compliance, with seven findings. The city's map must be at least as inclusive as SANDAG's. Nine zones it excluded (CP, D, IG, M-1/CZ, IL, OS, PS, RE and VC/CZ) principally or conditionally permit residential or commercial use. Habitat, wetland-buffer and rent-control sites must go back into the capacity count. The walking-path exemption came with no evidence and counted only sidewalks. HCD could not verify the 50 percent site deferral or the 40 percent low-resource deferral for the Oceanside Transit Center zone. The response was due December 14, 2026. The city must either amend the ordinance or re-enact it with findings that it complies; otherwise HCD may notify the Attorney General. Details in [sb79-hcd-ordinance-findings](sb79-hcd-ordinance-findings.md).
 
 **SANDAG map suit.** CalHDF and Californians for Homeownership sued SANDAG in September 2026 over how its map classified the station (Hoodline, September 10, 2026).
 
@@ -84,6 +85,8 @@ The general patterns (tier manipulation, walking-path fabrication, creative defi
 ---
 
 ## San Marcos
+
+**HCD review.** HCD's letter of October 27, 2026 found both ordinances not in substantial compliance. The eligible-site list leaves out OP, SR, L-I, I and I-2 zones, which conditionally permit residential or commercial uses, and the public zoning map does not show which sites are covered. The response was due December 26, 2026. See [sb79-hcd-ordinance-findings](sb79-hcd-ordinance-findings.md).
 
 On July 14, 2026 the council adopted Urgency Ordinance No. 2026-1580 (four votes required) and introduced Ordinance No. 2026-1581, which adds Chapter 20.280. Second reading was July 28, 2026. The ordinance relies on a "One-Mile Walking Path Methodology Memorandum" dated June 12, 2026. Like Oceanside, San Marcos used an urgency ordinance to cover the gap after July 1. Pull the methodology memo before relying on any San Marcos exemption map.
 
@@ -110,7 +113,7 @@ Both cities have COASTER stations: Carlsbad Village, Carlsbad Poinsettia and Enc
 
 ## Verification Flags
 
-- The Oceanside HCD letter of October 15, 2026, the "more than 25,000 to zero" capacity slide (Streetsblog California, June 29, 2026) and the SANDAG lawsuit come from press coverage. Pull the letter, the slide deck and the complaint before quoting them.
+- The Oceanside and San Marcos HCD letters were read from HCD's copies on December 22, 2026. The "more than 25,000 to zero" capacity slide (Streetsblog California, June 29, 2026) and the SANDAG lawsuit come from press coverage. Pull the slide deck and the complaint before quoting them.
 - The CalHDF and Californians for Homeownership letter to Oceanside is summarized from the pipeline's extraction of the May 20, 2026 council packet. Pull the original before quoting it.
 - Escondido's second reading was on the November 4, 2026 agenda. Confirm adoption in the minutes.
 
@@ -126,4 +129,5 @@ Both cities have COASTER stations: Carlsbad Village, Carlsbad Poinsettia and Enc
 - SANDAG Board packet January 30, 2026 (SB 79 opposition letter); legislative reports March 12-27, 2026; Regional Planning Committee transcript May 29, 2026.
 - NCTD Board packet March 19, 2026 (SB 79 staff report) and April 16, 2026 (March 19 minutes, item 16 vote).
 - HCD March 2026 MPO advisory on SB 79 train counting; HCD technical assistance letter to Los Angeles, June 22, 2026.
+- HCD findings letters to Oceanside (October 15, 2026) and San Marcos (October 27, 2026); links in [sb79-hcd-ordinance-findings](sb79-hcd-ordinance-findings.md).
 - CP&DR, "Cities tussle with HCD over SB 79 implementation," November 2, 2026; Streetsblog California, June 29, 2026; Hoodline, September 10, 2026.

@@ -38,6 +38,12 @@ Aliases: sb 79 north county, oceanside sb 79, escondido sb 79, san marcos sb 79,
 Skills: draft-pra-request
 Aliases: ab 1398, rezoning deadline, housing element rezoning, rezoning compliance
 
+## ca-housing-law / sb-79 / obstruction-patterns / transit-oriented-development
+
+**sb79-hcd-ordinance-findings** → [sb79-hcd-ordinance-findings](articles/ca-housing-law/sb79-hcd-ordinance-findings.md)
+Skills: draft-pra-request
+Aliases: sb 79 hcd findings, sb 79 findings letter, san diego sb 79 ordinance, ordinance 22099, lemon grove sb 79, sb 79 walking path substantial evidence, sb 79 zoned for
+
 ## coastal-zone / density-caps / policy-impact / obstruction-patterns / coastal-act / sb-79 / density-bonus / fiscal-impact / housing-supply
 
 **oceanside-density-cap-findings** → [oceanside-density-cap-findings](articles/coastal-zone/oceanside-density-cap-findings.md)

@@ -24,6 +24,7 @@ aliases:
   - our neighborhood voices
 related:
   - north-county-sb79-implementation
+  - sb79-hcd-ordinance-findings
   - north-county-enforcement-cases
   - infrastructure-backlash-cycle
   - fiscal-productivity
@@ -31,7 +32,7 @@ related:
   - cpra-compliance
   - policy-impact-filing-analysis
   - yimby-policy-framework
-last-updated: 2026-12-01
+last-updated: 2026-12-22
 ---
 
 # California Housing Law — Enforcement & Legal Exposure
@@ -180,7 +181,7 @@ These patterns are generalizable across California cities. Specific local instan
 | Pattern | Mechanism | Legal Vulnerability |
 |---------|-----------|-------------------|
 | **Tier manipulation** | Undercount transit service to classify station as lower SB 79 tier | Train count data from multiple operators; HCD can reclassify |
-| **Walking path fabrication** | Require continuous sidewalk for SB 79 walking distance; use own infrastructure neglect as basis | State law defines walking distance, not walking path quality |
+| **Walking path fabrication** | Require continuous sidewalk for SB 79 walking distance; use own infrastructure neglect as basis | State law defines walking distance, not walking path quality. HCD rejected sidewalk-only tests in Oceanside, Lemon Grove and San Diego in 2026 and puts the burden of parcel-level proof on the city ([sb79-hcd-ordinance-findings](sb79-hcd-ordinance-findings.md)) |
 | **Coastal Act shield** | Route denials through CCC to override density bonus and state mandates | Tension unresolved; New Commune opened door but didn't close it |
 | **Creative definitions** | Redefine statutory terms narrowly (Good Cause = rent control, walking path = paved sidewalk) | HCD guidance, legislative intent, plain statutory language |
 | **Design review as delay** | Use subjective design standards to impose repeated continuances | SB 330: max 5 hearings; AB 1893: unnecessary delay = disapproval |
