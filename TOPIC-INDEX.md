@@ -18,7 +18,7 @@ Aliases: apartment safety, multi-family fire safety, surfside condo collapse, bu
 
 **ca-housing-enforcement** → [ca-housing-enforcement](articles/ca-housing-law/ca-housing-enforcement.md)
 Skills: draft-pra-request
-Aliases: california housing law, haa enforcement, housing accountability act, builders remedy, sb 79 compliance, anticipatory compliance, decertification threat, our neighborhood voices
+Aliases: california housing law, haa enforcement, housing accountability act, builders remedy, sb 79 compliance, anticipatory compliance, decertification threat, our neighborhood voices, rhnd, regional housing need determination, rhnd objection, cost burden adjustment
 
 ## ca-housing-law / builders-remedy / housing-element / obstruction-patterns / sb-330
 
