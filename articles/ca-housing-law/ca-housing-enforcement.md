@@ -22,6 +22,10 @@ aliases:
   - anticipatory compliance
   - decertification threat
   - our neighborhood voices
+  - rhnd
+  - regional housing need determination
+  - rhnd objection
+  - cost burden adjustment
 related:
   - north-county-sb79-implementation
   - sb79-hcd-ordinance-findings
@@ -32,7 +36,7 @@ related:
   - cpra-compliance
   - policy-impact-filing-analysis
   - yimby-policy-framework
-last-updated: 2026-12-22
+last-updated: 2026-12-30
 ---
 
 # California Housing Law — Enforcement & Legal Exposure
@@ -107,6 +111,39 @@ Court-ordered compliance / rezoning
 
 ---
 
+## How the Regional Number Is Set (RHND)
+
+RHNA starts with one number per region, the Regional Housing Need Determination. HCD sets it under Gov. Code § 65584.01 after consulting the council of governments (COG). The COG then divides it among cities (§ 65584.04). The fight over the regional total happens once per cycle and is short.
+
+- **Objection window:** 30 days from HCD's letter (§ 65584.01(c)(1)).
+- **Two grounds only** (§ 65584.01(c)(2)): HCD used the wrong DOF population projection. Or the result is "not a reasonable application of the methodology and assumptions" in subdivision (b). The COG must propose an alternative number with analysis.
+- **HCD decides alone:** HCD issues a final written determination within 45 days (§ 65584.01(c)(3)). No board, no hearing officer, no appeal.
+- **No court review:** *City of Irvine v. SCAG* (2009) 175 Cal.App.4th 506 bars suits over RHNA allocations. The administrative process is the exclusive remedy.
+  - *Orange County Council of Governments v. Velasquez* (Cal. Ct. App. July 27, 2023, B317856) applied Irvine to HCD's regional determination. It affirmed dismissal of OCCOG's suit over the 6th-cycle SCAG number.
+  - That opinion is unpublished, so a party cannot cite it as precedent (Cal. Rules of Court, rule 8.1115). It still shows how a court reads Irvine.
+  - *City of Coronado v. SANDAG* (2022) reached the same result for allocation challenges.
+- **Later laws do not reopen it:** a statute enacted after the final determination is no basis for revision (§ 65584.01(d)).
+
+**Cost burden counts every income tier.** § 65584.01(b)(1)(H) names all four tiers. It reads: "the share of very low, low-, moderate-, and above moderate-income households" paying over 30% on housing. HCD multiplies the gap between the regional and national rates by occupied households. It then subtracts households counted as both overcrowded and cost burdened.
+
+**SCAG 7th cycle (2029 to 2037).**
+
+- HCD issued 1,359,750 units on Oct. 15, 2026, up 1.3% from the 6th cycle's 1,341,827.
+- The net cost-burden adjustment was 504,627 units, 37% of the total. That is 764,476 less a 259,849 overlap. The regional rate was 43.19% against 31.45% nationally.
+- SCAG objected on Nov. 13, 2026. It asked to count cost burden for lower-income tiers only. That would have cut 277,824 units, to 1,081,926.
+- SCAG said median earners and up "respond rationally to market pressures." In its view, their cost burden is a choice.
+- HCD denied the objection on Dec. 22, 2026. The statute names all four tiers, and a gap-to-national measure is already conservative. Lower burden rates among higher earners do not make the burden acceptable.
+- The 1,359,750 figure is final.
+- SCAG's own IPUMS table undercuts its choice argument. 41.2% of the region's moderate-income households are cost burdened, against 23.5% nationally.
+
+**History:** SCAG objected to the 6th-cycle number in 2019 and proposed 823,808 units. HCD moved from 1,344,740 to 1,341,827, a 0.2% change. Two cycles in a row, a SCAG objection has barely moved the regional total.
+
+**Use:** After the final written determination, the regional number is settled. A city official who says it "can be challenged in court" is wrong. The remaining fights are over the allocation methodology, which HCD reviews under § 65584.04(i), and city appeals to the COG.
+
+Sources: HCD, SCAG 7th Cycle Final Determination Letter (Oct. 15, 2026); SCAG, 7th Cycle RHND Objection Letter (Nov. 13, 2026); HCD, Final RHND Objection Response (Dec. 22, 2026), https://scag.ca.gov/sites/default/files/2026-12/SCAG-Objection-HCD-Response-Letter-Final.pdf; HCD, California's Housing Future 2040: The Next RHNA (April 2024), p. 76; *OCCOG v. Velasquez*, https://oag.ca.gov/system/files/attachments/press-docs/B317856_OPF_Opinion_Blueback_Signed%20(002).pdf.
+
+---
+
 ## Key Case Law
 
 | Case | Year | Holding | Impact |
@@ -116,6 +153,8 @@ Court-ordered compliance / rezoning
 | **Cal. Renters v. City of San Mateo** | 2021 | Post-SB 167 HAA enforcement | Established modern HAA enforcement standard |
 | **New Commune v. Redondo Beach** | 2024 | Partial BR in Coastal Zone with limitations | Coastal Act partially shields cities but not completely |
 | **Martinez v. City of Clovis** | 2023 | Substantial compliance is question of law | City self-certification insufficient |
+| **City of Irvine v. SCAG**, 175 Cal.App.4th 506 | 2009 | RHNA administrative process is the exclusive remedy; no judicial review of allocations | Cities cannot sue over their RHNA share |
+| **OCCOG v. Velasquez** (B317856, unpublished) | 2023 | Irvine's bar extends to HCD's regional determination | The regional total is final once HCD rules on the objection |
 
 **YIMBY Law litigation record: 9 wins out of 10 lawsuits filed.** Cities almost always lose HAA cases.
 
