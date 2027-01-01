@@ -108,7 +108,7 @@ Aliases: supply skepticism, does building housing lower rents, luxury housing af
 
 **yimby-policy-framework** → [yimby-policy-framework](articles/housing-advocacy/yimby-policy-framework.md)
 Skills: _(none)_
-Aliases: yimby position, california yimby policy, yimby action platform, nolan gray housing position, yimby vs nimby, left yimby, supply-side socialism, yimby dsa convergence
+Aliases: yimby position, california yimby policy, yimby action platform, nolan gray housing position, yimby vs nimby, left yimby, supply-side socialism, yimby dsa convergence, mixed-use zoning, use separation cost, zoning externalities or misallocation
 
 ## housing-models / social-housing / international-housing / homelessness / housing-first / public-land-banking
 

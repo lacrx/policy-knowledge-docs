@@ -19,6 +19,9 @@ aliases:
   - left yimby
   - supply-side socialism
   - yimby dsa convergence
+  - mixed-use zoning
+  - use separation cost
+  - zoning externalities or misallocation
 related:
   - vienna-model
   - japan-housing-model
@@ -29,7 +32,7 @@ related:
   - european-rent-regulation-reference
   - ca-housing-enforcement
   - complete-housing-position
-last-updated: 2026-07-13
+last-updated: 2027-01-01
 ---
 
 # YIMBY Policy Framework — Official Positions and Internal Nuance
@@ -62,6 +65,11 @@ This is not market fundamentalism. It is a sequencing argument: subsidies into a
 | Legalize ADUs | Ministerial approval for accessory dwelling units (CA ADU reform: ~150,000 permitted, ~80,000 built). |
 | Streamline permitting | Reduce discretionary review. Shorten timelines. Provide certainty for builders. |
 | Eliminate minimum lot sizes | Allow smaller lots and higher density in suburbs. |
+| Legalize mixed use | Allow housing in commercial zones (CA AB 2011, Gov. Code § 65912.100 et seq.; SB 6, Gov. Code § 65852.24), and small shops and offices in residential zones. |
+
+**Evidence on use separation.** Most zoning research measures density limits. Ho, Hsieh, Hsu & Luo (2026, NBER Working Paper 35455, not peer reviewed) measure the other half: rules that separate homes from jobs. They compare block groups in 34 US metros with Taipei, where most zones allow both uses. US neighborhoods are far more specialized. In the model, cutting the spread of US use wedges to Taipei's level raises resident welfare by 9.3% in the average metro (Chicago 30.3%, San Jose 2.6%). Zoning leans slightly toward mixing, not separation, but that targeted part explains only 5% to 31% of the variation across cities (R², Fig. 11). Removing only the untargeted part still gains 2.8%.
+
+Use it for the direction, not the number. The wedges are model residuals, not read from zoning maps, so any US-Taipei difference the model omits is counted as zoning. The paper's check is indirect: wedges are largest where they would have to fight market forces. Cite the 9.3% as a model estimate from one working paper. Free copy: nber.org/papers/w35455.
 
 ### Tier 2: Feasibility and Construction Costs
 
@@ -304,6 +312,7 @@ YIMBY is not moving left. The left is discovering supply. The meeting point is t
 
 - California YIMBY Policy Framework, Chapter 2 (2024). cayimby.org/resources/policy-framework/chapter-2/
 - Gray, M.N. (2022). *Arbitrary Lines: How Zoning Broke the American City and How to Fix It.* Island Press.
+- Ho, Y.-H., Hsieh, C.-T., Hsu, W.-T. & Luo, Y.-J. (2026). "Zoning: Externalities or Misallocation?" NBER Working Paper 35455. doi:10.3386/w35455
 - Gray, M.N. (2025). "Where Are All the Cranes?" Arbitrary Lines (Substack).
 - Gray, M.N. (2025). "Supply and the Housing Crisis: A Debate." *Dissent Magazine*.
 - Gray, M.N. & Marohn, C. (2023). Debate: Strong Towns & YIMBY Approaches. Building Culture Podcast #29.
